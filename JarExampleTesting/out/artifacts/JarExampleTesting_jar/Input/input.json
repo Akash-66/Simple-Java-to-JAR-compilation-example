@@ -1,0 +1,7 @@
+{
+  "url": "https://practicetestautomation.com/practice-test-login/",
+  "browser": "chrome",
+  "timeout": 10,
+  "user": "student",
+  "pass": "Password123"
+}
